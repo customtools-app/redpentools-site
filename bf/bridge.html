@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Red Pen Tools ad images</title>
+<body style="font:16px -apple-system,sans-serif;padding:24px">Red Pen Tools Black Friday ad images.<div id="s"></div>
+<script>
+(async()=>{const out=[];for(let i=1;i<=8;i++){const b=await (await fetch('ad-'+i+'.jpg')).arrayBuffer();out.push({name:'rpt-bf-ad-'+i+'.jpg',type:'image/jpeg',buf:b});}
+window.__imgs=out;document.getElementById('s').textContent=' Loaded '+out.length;
+const ok=['https://business.facebook.com','https://adsmanager.facebook.com','https://www.facebook.com'];
+addEventListener('message',e=>{if(ok.includes(e.origin)&&e.data==='rpt-send'){e.source.postMessage({rpt:out},e.origin);}});
+if(window.opener){for(const o of ok){try{window.opener.postMessage({rptReady:true},o)}catch(_){}}}
+})();
+</script></body>
