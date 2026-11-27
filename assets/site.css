@@ -460,3 +460,12 @@ section { padding: 28px 0; }
 .shots-devices{display:grid;grid-template-columns:1fr 1fr 1.6fr;gap:20px;align-items:end;margin-top:28px}
 .shots-devices img{border-radius:22px}
 @media (max-width:720px){.shots-grid{grid-template-columns:1fr}.shots-devices{grid-template-columns:1fr 1fr}.shots-devices figure:last-child{grid-column:1/-1}}
+
+/* Sale bar (removes itself after data-sale-until) */
+.sale-bar{background:linear-gradient(90deg,#b3131b,#e0262e);color:#fff;border-bottom:1px solid rgba(0,0,0,.2)}
+.sale-bar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding-top:12px;padding-bottom:12px}
+.sale-tag{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:#fff;color:#b3131b;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.sale-text{flex:1 1 260px;font-size:16px;line-height:1.4}
+.sale-bar .sale-btn{background:#fff;color:#b3131b;min-height:40px;padding:0 18px;font-size:15px;white-space:nowrap}
+.sale-bar .sale-btn:focus-visible{outline-color:#fff}
+.sale-only{font-weight:650;color:var(--text)}
